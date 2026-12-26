@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Sid Lais' GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 22, Total Commits  (last year) : 3954, Total PRs: 1153, Total Issues: 141, Contributed to (last year): 56</desc>
+        <desc id="descId">Total Stars Earned: 22, Total Commits  (last year) : 3994, Total PRs: 1172, Total Issues: 141, Contributed to (last year): 56</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 63.49288545758255;
+        stroke-dashoffset: 63.492807571196195;
       }
     }
   
